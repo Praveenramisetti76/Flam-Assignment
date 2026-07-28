@@ -219,7 +219,7 @@ export const LineChart: React.FC = () => {
     // Convert mouse X back to timestamp
     const hoverTime = currentMinTime + ((mouseX - padding.left) / plotWidth) * (currentMaxTime - currentMinTime);
 
-    // Binary search closest point
+    // Binary search closest point for hover tooltip
     let low = 0;
     let high = data.length - 1;
     let closestIndex = 0;
